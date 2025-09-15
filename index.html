@@ -1,0 +1,109 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>绿色森林 - 主页</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="forest-header">
+        <h1>绿色森林</h1>
+        <p>探索大自然的绿色宝藏，感受森林的宁静与生机</p>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html" class="active">主页</a></li>
+                <li><a href="forest-types.html">森林类型</a></li>
+                <li><a href="tree-species.html">树木种类</a></li>
+                <li><a href="conservation.html">保护行动</a></li>
+                <li><a href="gallery.html">森林画廊</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="forest-container">
+        <section class="hero-section">
+            <h2>欢迎来到绿色森林世界</h2>
+            <p>森林是地球的肺，是无数生物的家园。让我们一起了解、欣赏并保护这些珍贵的自然资源。</p>
+            <div class="hero-image">
+                <div style="background: linear-gradient(45deg, #2e7d32, #4caf50); height: 200px; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">
+                    森林美景展示区
+                </div>
+            </div>
+        </section>
+
+        <section class="forest-gallery">
+            <div class="tree-card">
+                <h3>古老橡树</h3>
+                <p>橡树是森林中的巨人，有些可以活上数百年。它们为无数动物提供栖息地，是生态系统的重要组成部分。</p>
+                <a href="tree-species.html#oak" class="card-link">了解更多 →</a>
+            </div>
+            
+            <div class="tree-card">
+                <h3>挺拔松树</h3>
+                <p>松树适应性强，能在各种环境中生长。它们的针叶能有效减少水分蒸发，是北方森林的主要树种。</p>
+                <a href="tree-species.html#pine" class="card-link">了解更多 →</a>
+            </div>
+            
+            <div class="tree-card">
+                <h3>优雅桦树</h3>
+                <p>桦树以其洁白的树皮而闻名，是森林中的美丽装饰。它们生长迅速，常常是森林恢复的先锋树种。</p>
+                <a href="tree-species.html#birch" class="card-link">了解更多 →</a>
+            </div>
+        </section>
+
+        <section class="forest-facts">
+            <h2>森林知识小贴士</h2>
+            <ul class="facts-list">
+                <li>森林覆盖了地球陆地面积的31%</li>
+                <li>亚马逊雨林被称为"地球之肺"，产生全球20%的氧气</li>
+                <li>一棵成年树每年可以吸收约22公斤的二氧化碳</li>
+                <li>森林是超过80%陆地生物的家园</li>
+                <li>保护森林就是保护我们自己的未来</li>
+            </ul>
+        </section>
+
+        <section class="interactive-section">
+            <h2>森林声音体验</h2>
+            <p>点击下方按钮，聆听森林的声音</p>
+            <div class="sound-controls">
+                <button class="sound-button" id="forestSound">🌿 播放森林音效 🌿</button>
+                <div class="volume-control">
+                    <label for="volumeSlider">音量:</label>
+                    <input type="range" id="volumeSlider" min="0" max="1" step="0.1" value="0.7">
+                </div>
+                <div class="audio-status" id="audioStatus"></div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="forest-footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <h3>快速链接</h3>
+                <ul>
+                    <li><a href="index.html">主页</a></li>
+                    <li><a href="forest-types.html">森林类型</a></li>
+                    <li><a href="tree-species.html">树木种类</a></li>
+                    <li><a href="conservation.html">保护行动</a></li>
+                    <li><a href="gallery.html">森林画廊</a></li>
+                </ul>
+            </div>
+            <div class="footer-info">
+                <h3>关于我们</h3>
+                <p>绿色森林网站致力于传播森林知识，提高公众对森林保护的意识。</p>
+            </div>
+        </div>
+        <p>&copy; 2025 绿色森林 | 保护环境，从我做起</p>
+    </footer>
+
+    <!-- 隐藏的音频元素 -->
+    <audio id="forestAudio" loop>
+        <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_5c1d868490.mp3" type="audio/mpeg">
+        您的浏览器不支持音频元素。
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!-- gallery.html -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>森林画廊 - 绿色森林</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="forest-header">
+        <h1>绿色森林</h1>
+        <p>探索大自然的绿色宝藏，感受森林的宁静与生机</p>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">主页</a></li>
+                <li><a href="forest-types.html">森林类型</a></li>
+                <li><a href="tree-species.html">树木种类</a></li>
+                <li><a href="conservation.html">保护行动</a></li>
+                <li><a href="gallery.html" class="active">森林画廊</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="forest-container">
+        <section class="page-header">
+            <h2>森林美景画廊</h2>
+            <p>欣赏世界各地的森林美景，感受大自然的神奇魅力。</p>
+        </section>
+
+        <section class="gallery-filters">
+            <h3>筛选:</h3>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="tropical">热带雨林</button>
+                <button class="filter-btn" data-filter="temperate">温带森林</button>
+                <button class="filter-btn" data-filter="boreal">寒带森林</button>
+            </div>
+        </section>
+
+        <section class="forest-gallery-grid">
+            <div class="gallery-item" data-category="tropical">
+                <div class="gallery-image" style="background: linear-gradient(45deg, #1b5e20, #43a047); height: 200px;"></div>
+                <div class="gallery-info">
+                    <h3>亚马逊雨林</h3>
+                    <p>世界上最大的热带雨林，被誉为"地球之肺"</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="temperate">
+                <div class="gallery-image" style="background: linear-gradient(45deg, #558b2f, #9ccc65); height: 200px;"></div>
+                <div class="gallery-info">
+                    <h3>北美红杉林</h3>
+                    <p>世界上最高的树木，可达100米以上</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="boreal">
+                <div class="gallery-image" style="background: linear-gradient(45deg, #004d40, #26a69a); height: 200px;"></div>
+                <div class="gallery-info">
+                    <h3>西伯利亚针叶林</h3>
+                    <p>世界上最大的寒带森林，覆盖广袤土地</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="temperate">
+                <div class="gallery-image" style="background: linear-gradient(45deg, #8bc34a, #cddc39); height: 200px;"></div>
+                <div class="gallery-info">
+                    <h3>德国黑森林</h3>
+                    <p>欧洲著名的森林景观，童话故事的发源地</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="tropical">
+                <div class="gallery-image" style="background: linear-gradient(45deg, #388e3c, #66bb6a); height: 200px;"></div>
+                <div class="gallery-info">
+                    <h3>刚果盆地雨林</h3>
+                    <p>非洲最大的热带雨林，生物多样性丰富</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="boreal">
+                <div class="gallery-image" style="background: linear-gradient(45deg, #2e7d32, #64dd17); height: 200px;"></div>
+                <div class="gallery-info">
+                    <h3>加拿大北方森林</h3>
+                    <p>北美洲广袤的针叶林带，景色壮丽</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-info-section">
+            <h2>森林摄影技巧</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <h3>黄金时段</h3>
+                    <p>日出和日落时分的柔和光线最适合拍摄森林</p>
+                </div>
+                <div class="tip-card">
+                    <h3>前景构图</h3>
+                    <p>利用前景的树木或花草增加画面层次感</p>
+                </div>
+                <div class="tip-card">
+                    <h3>三脚架</h3>
+                    <p>在光线较暗的森林中使用三脚架保证画面清晰</p>
+                </div>
+                <div class="tip-card">
+                    <h3>广角镜头</h3>
+                    <p>广角镜头能更好地展现森林的广阔感</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="forest-footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <h3>快速链接</h3>
+                <ul>
+                    <li><a href="index.html">主页</a></li>
+                    <li><a href="forest-types.html">森林类型</a></li>
+                    <li><a href="tree-species.html">树木种类</a></li>
+                    <li><a href="conservation.html">保护行动</a></li>
+                    <li><a href="gallery.html">森林画廊</a></li>
+                </ul>
+            </div>
+            <div class="footer-info">
+                <h3>关于我们</h3>
+                <p>绿色森林网站致力于传播森林知识，提高公众对森林保护的意识。</p>
+            </div>
+        </div>
+        <p>&copy; 2025 绿色森林 | 保护环境，从我做起</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // 画廊筛选功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // 更新激活状态
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    const filter = this.getAttribute('data-filter');
+                    
+                    // 筛选显示项目
+                    galleryItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

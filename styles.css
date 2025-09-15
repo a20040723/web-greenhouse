@@ -1,0 +1,607 @@
+/* styles.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #e8f5e9, #c8e6c9);
+    color: #2e7d32;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.forest-header {
+    text-align: center;
+    padding: 2rem 0;
+    background: linear-gradient(rgba(46, 125, 50, 0.8), rgba(38, 102, 41, 0.9));
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.forest-header h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    margin-bottom: 1rem;
+}
+
+.forest-header p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 1.5rem;
+}
+
+.main-nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.main-nav li {
+    margin: 0 1rem;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.forest-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.page-header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #1b5e20;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto;
+    color: #388e3c;
+}
+
+.forest-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.tree-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    border: 2px solid #81c784;
+    position: relative;
+}
+
+.tree-card:hover {
+    transform: translateY(-10px);
+    background: rgba(232, 245, 233, 0.95);
+}
+
+.tree-card h3 {
+    color: #388e3c;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #a5d6a7;
+    padding-bottom: 0.5rem;
+}
+
+.card-link {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    color: #2e7d32;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card-link:hover {
+    text-decoration: underline;
+}
+
+.forest-facts {
+    background: rgba(76, 175, 80, 0.1);
+    border-radius: 15px;
+    padding: 2rem;
+    margin: 2rem 0;
+    border-left: 5px solid #4caf50;
+}
+
+.forest-facts h2 {
+    margin-bottom: 1.5rem;
+    color: #1b5e20;
+}
+
+.facts-list {
+    list-style-type: none;
+}
+
+.facts-list li {
+    padding: 0.8rem 0;
+    border-bottom: 1px dashed #a5d6a7;
+    font-size: 1.1rem;
+}
+
+.facts-list li:before {
+    content: "🌲 ";
+    margin-right: 10px;
+}
+
+.forest-footer {
+    text-align: center;
+    padding: 2rem;
+    background: #1b5e20;
+    color: white;
+    margin-top: 2rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+    text-align: left;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin: 0.5rem 0;
+}
+
+.footer-links a {
+    color: #a5d6a7;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.tree-animation {
+    position: absolute;
+    font-size: 2rem;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+    }
+}
+
+.interactive-section {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(165, 214, 167, 0.3);
+    border-radius: 15px;
+    margin: 2rem 0;
+}
+
+.sound-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.sound-button {
+    background: #4caf50;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 300px;
+}
+
+.sound-button:hover {
+    background: #388e3c;
+    transform: scale(1.05);
+}
+
+.sound-button:active {
+    transform: scale(0.95);
+}
+
+.volume-control {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    max-width: 300px;
+}
+
+.volume-control label {
+    font-weight: bold;
+}
+
+.volume-control input {
+    flex: 1;
+}
+
+.audio-status {
+    margin-top: 1rem;
+    font-style: italic;
+    color: #1b5e20;
+    min-height: 1.5rem;
+}
+
+/* 森林类型页面样式 */
+.forest-types-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.forest-type-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border: 2px solid #81c784;
+}
+
+.forest-type-card h3 {
+    color: #388e3c;
+    margin-bottom: 1rem;
+}
+
+.forest-type-image {
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.forest-type-card ul {
+    list-style-type: none;
+    margin-top: 1rem;
+}
+
+.forest-type-card li {
+    padding: 0.3rem 0;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.forest-type-card li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #4caf50;
+    font-weight: bold;
+}
+
+.forest-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.forest-table th,
+.forest-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #a5d6a7;
+}
+
+.forest-table th {
+    background: #4caf50;
+    color: white;
+}
+
+/* 树木种类页面样式 */
+.tree-species-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.tree-species-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border: 2px solid #81c784;
+}
+
+.tree-species-card h3 {
+    color: #388e3c;
+    margin: 1rem 0;
+}
+
+.tree-species-info p {
+    margin: 0.5rem 0;
+}
+
+.characteristics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.characteristic-card {
+    background: rgba(76, 175, 80, 0.1);
+    border-radius: 15px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.characteristic-card h3 {
+    color: #1b5e20;
+    margin-bottom: 1rem;
+}
+
+/* 保护行动页面样式 */
+.actions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.action-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border: 2px solid #81c784;
+    text-align: center;
+}
+
+.action-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.action-card h3 {
+    color: #388e3c;
+    margin-bottom: 1rem;
+}
+
+.organizations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.organization-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border: 2px solid #81c784;
+}
+
+.organization-card h3 {
+    color: #388e3c;
+    margin-bottom: 1rem;
+}
+
+.org-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #2e7d32;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.org-link:hover {
+    text-decoration: underline;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.stat-card {
+    background: rgba(76, 175, 80, 0.1);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    border: 2px solid #4caf50;
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #1b5e20;
+}
+
+.stat-description {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+.tips-list {
+    list-style-type: none;
+    max-width: 800px;
+    margin: 2rem auto;
+    text-align: left;
+}
+
+.tips-list li {
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.7);
+    margin: 1rem 0;
+    border-radius: 10px;
+    position: relative;
+    padding-left: 3rem;
+}
+
+.tips-list li:before {
+    content: "🌿";
+    position: absolute;
+    left: 1rem;
+    font-size: 1.5rem;
+}
+
+/* 森林画廊页面样式 */
+.gallery-filters {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.filter-buttons {
+    margin-top: 1rem;
+}
+
+.filter-btn {
+    background: #4caf50;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    margin: 0.5rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #388e3c;
+    transform: translateY(-2px);
+}
+
+.forest-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.gallery-item {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border: 2px solid #81c784;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-10px);
+}
+
+.gallery-info {
+    padding: 1.5rem;
+}
+
+.gallery-info h3 {
+    color: #388e3c;
+    margin-bottom: 0.5rem;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.tip-card {
+    background: rgba(76, 175, 80, 0.1);
+    border-radius: 15px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.tip-card h3 {
+    color: #1b5e20;
+    margin-bottom: 1rem;
+}
+
+.hero-section {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.hero-section h2 {
+    color: #1b5e20;
+    margin-bottom: 1rem;
+}
+
+.hero-image {
+    max-width: 800px;
+    margin: 2rem auto;
+}
+
+@media (max-width: 768px) {
+    .forest-header h1 {
+        font-size: 2rem;
+    }
+    
+    .forest-gallery,
+    .forest-types-grid,
+    .tree-species-section,
+    .actions-grid,
+    .organizations-grid,
+    .stats-container,
+    .forest-gallery-grid,
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .main-nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .main-nav li {
+        margin: 0.5rem 0;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .footer-links,
+    .footer-info {
+        margin-bottom: 1.5rem;
+    }
+}
